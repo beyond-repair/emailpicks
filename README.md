@@ -26,3 +26,9 @@ A plain-English comparison of email marketing tools (Kit, MailerLite, Brevo, bee
 - Contact email for everything: atomic.dream.labs@gmail.com.
 - Nothing goes live or is sent until Scrutinizer passes it. Reviews: beyond-repair/adl-operations, governance/REVIEWS.md.
 - Verified revenue across all products: $0.
+
+## Operating state checked Dec 23, 2026, about 2:03 AM ET (read-only)
+- This repository is public on GitHub. The line under the title saying "Private product repository" and the rule "Private repository. Keep it private" are out of date.
+- Live site https://adl-emailpicks.vercel.app/ returns HTTP 200.
+- How it makes money: Moosend affiliate commission. The Moosend referral link on the live page redirects (HTTP 302) to moosend.com with the partner key. Other tools are plain links. It does not need the Stripe key.
+- Verified revenue: $0.
