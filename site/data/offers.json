@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "kit",
+    "name": "Kit (formerly ConvertKit)",
+    "homepage": "https://kit.com/",
+    "pricingUrl": "https://kit.com/pricing",
+    "bestFor": "Creators selling newsletters, courses or digital products",
+    "free": "Free plan up to 10,000 subscribers",
+    "paid": "Creator and Pro plans; price scales with subscriber count (see official pricing)",
+    "trial": "14-day free trial of Creator/Pro, no card required",
+    "facts": [
+      "Free plan for up to 10,000 subscribers",
+      "No sending limits on any plan, per Kit's pricing FAQ",
+      "Refund within the first 30 days of signing up",
+      "Free migration service on paid plans"
+    ]
+  },
+  {
+    "slug": "mailerlite",
+    "name": "MailerLite",
+    "homepage": "https://www.mailerlite.com/",
+    "pricingUrl": "https://www.mailerlite.com/pricing",
+    "bestFor": "Small businesses that want a low monthly price",
+    "free": "Free plan: up to 250 subscribers and 2,500 emails/month",
+    "paid": "Comfort from $12/month; Power from $25/month",
+    "trial": "14 days of paid features for every new signup",
+    "facts": [
+      "Plans: Free, Comfort, Power, Enterprise",
+      "Pricing is based on active subscribers and send volume, not feature access",
+      "Comfort allows 10× your subscriber tier in monthly emails",
+      "Power includes unlimited monthly emails up to 200,000 subscribers (fair use)"
+    ]
+  },
+  {
+    "slug": "brevo",
+    "name": "Brevo",
+    "homepage": "https://www.brevo.com/",
+    "pricingUrl": "https://www.brevo.com/pricing/",
+    "bestFor": "Senders who want to pay by email volume rather than list size",
+    "free": "Free forever plan, no credit card needed",
+    "paid": "Starter $9/month ($97/year); Standard $18/month ($194/year)",
+    "trial": "Free plan instead of a trial",
+    "facts": [
+      "Paid plans start from 5,000 emails per month",
+      "Pay-as-you-go email credits that do not expire are available",
+      "Billing by credit card (through Adyen) or PayPal",
+      "Accounts must be approved for sending before the first campaign"
+    ]
+  },
+  {
+    "slug": "beehiiv",
+    "name": "beehiiv",
+    "homepage": "https://www.beehiiv.com/",
+    "pricingUrl": "https://www.beehiiv.com/pricing",
+    "bestFor": "Newsletter publishers who want paid subscriptions and a website",
+    "free": "Free forever up to 2,500 subscribers",
+    "paid": "Lite listed at $49/month, Pro at $95/month (varies by subscriber count; see official pricing)",
+    "trial": "Free trial on Lite and Pro, no card needed",
+    "facts": [
+      "Lite up to 100,000 subscribers; Pro up to 250,000",
+      "beehiiv takes 0% of paid-subscription and digital-product revenue (Stripe fees still apply)",
+      "Website, podcast, community and digital products are on every plan",
+      "Removing beehiiv branding is a Pro feature"
+    ]
+  },
+  {
+    "slug": "getresponse",
+    "name": "GetResponse",
+    "homepage": "https://www.getresponse.com/",
+    "pricingUrl": "https://www.getresponse.com/pricing",
+    "bestFor": "Businesses that want email marketing and automation in one tool",
+    "free": "Free account with limits (see official pricing)",
+    "paid": "Starter $19/month, or $15.58/month billed annually (entry list size)",
+    "trial": "14-day free trial",
+    "facts": [
+      "Plans shown: Starter, Marketer ($59/month), Creator ($69/month) at the entry list size",
+      "Monthly or 12-month billing",
+      "Annual billing includes a free custom domain",
+      "Offers migration help for contacts, templates and automations"
+    ]
+  },
+  {
+    "slug": "aweber",
+    "name": "AWeber",
+    "homepage": "https://www.aweber.com/",
+    "pricingUrl": "https://www.aweber.com/pricing.htm",
+    "bestFor": "Small lists that want a simple, long-running tool with phone support",
+    "free": "No free plan shown; 14-day free trial",
+    "paid": "Lite $15/month for 500 subscribers ($150/year); Plus $30/month for 500 subscribers ($240/year)",
+    "trial": "14-day free trial",
+    "facts": [
+      "Lite: 500 subscribers, 5,000 email sends for $15/month",
+      "Plus: 500 subscribers, 6,000 sends for $30/month",
+      "Plus adds unlimited landing pages, automations and custom segments",
+      "Free migration; toll-free phone number listed on the pricing page"
+    ]
+  },
+  {
+    "slug": "moosend",
+    "name": "Moosend",
+    "homepage": "https://moosend.com/",
+    "pricingUrl": "https://moosend.com/pricing/",
+    "bestFor": "Trying full features for a month before paying",
+    "free": "No permanent free plan shown",
+    "paid": "Price depends on contact count (see official pricing)",
+    "trial": "30-day free trial, no credit card required",
+    "facts": [
+      "Trial includes the email builder, templates, automations, segmentation and landing pages",
+      "Transactional email through SMTP and API",
+      "Accepts credit cards and PayPal for billing",
+      "Data stays intact when the trial ends"
+    ]
+  }
+]

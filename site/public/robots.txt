@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adl-emailpicks.vercel.app/sitemap.xml
